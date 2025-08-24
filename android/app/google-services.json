@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "754658941617",
+    "project_id": "reels-54120",
+    "storage_bucket": "reels-54120.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:754658941617:android:1ca053ddcf95e2e6f82090",
+        "android_client_info": {
+          "package_name": "com.reelsproject"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB-6molk0VoQ0VqYtGRBL9dRQIbT-bMMQ8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
